@@ -209,7 +209,10 @@ export default function ApiKeysPage() {
           <div className="text-center">
             <div className="mx-auto mb-5 w-fit"><Logo size={56} /></div>
             <h1 className="text-2xl font-extrabold text-white mb-2">API для разработчиков</h1>
-            <p className="text-gray-500 mb-7">Войдите, чтобы управлять API-ключами</p>
+            <p className="text-gray-500 mb-3">Войдите, чтобы управлять API-ключами</p>
+            <Link href="/docs" className="mb-7 inline-block text-sm text-[#00CC00] hover:underline">
+              Или сначала посмотрите документацию API →
+            </Link>
             <Link href="/login" className="inline-block bg-[#00FF00] hover:bg-[#00CC00] text-black px-8 py-3 min-h-[44px] leading-[44px] rounded-xl font-bold transition-colors">
               Войти
             </Link>
@@ -256,9 +259,12 @@ console.log(r.choices[0].message.content);`;
 
       <main className="max-w-6xl mx-auto px-4 py-10">
         <h1 className="text-3xl font-extrabold text-white mb-2">API-ключи</h1>
-        <p className="text-gray-500 mb-8">
+        <p className="text-gray-500 mb-3">
           OpenAI-совместимый API. Один ключ работает везде, где можно указать свой base URL: Codex CLI, Claude Code, Hermes, OpenClaw, Cline, Cursor, OpenCode, Zed и любом OpenAI SDK.
         </p>
+        <Link href="/docs" className="mb-8 inline-block text-sm text-[#00CC00] hover:underline">
+          Документация API: быстрый старт, эндпоинты, примеры кода →
+        </Link>
 
         {/* Модалка нового ключа */}
         {newKeyRaw && (

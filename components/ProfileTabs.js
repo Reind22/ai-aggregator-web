@@ -216,9 +216,17 @@ function KeysTab({ stats }) {
       <Section title="Как использовать">
         <ol className="space-y-2 text-sm text-gray-400 list-decimal list-inside">
           <li>Создай ключ на странице управления</li>
-          <li>Отправляй запросы на <code className="text-[#33FF33]">aicombiner.net/api/v1/chat/completions</code> с заголовком <code className="text-[#33FF33]">Authorization: Bearer sk-...</code></li>
+          <li className="min-w-0">
+            Отправляй запросы на{" "}
+            <code className="break-all text-[#33FF33]">aicombiner.net/v1/chat/completions</code>{" "}
+            с заголовком{" "}
+            <code className="break-all text-[#33FF33]">Authorization: Bearer sk-...</code>
+          </li>
           <li>Списания идут с пополненного баланса аккаунта</li>
         </ol>
+        <a href="/docs" className="mt-4 inline-block text-xs text-[#00CC00] hover:underline">
+          Документация API →
+        </a>
       </Section>
     </div>
   );
